@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "site", "runtimeExecutable": "cmd", "runtimeArgs": ["/c", "npm run dev"], "port": 5173 },
+    { "name": "producao", "runtimeExecutable": "cmd", "runtimeArgs": ["/c", "npm run preview"], "port": 4173 }
+  ]
+}
