@@ -44,17 +44,18 @@ export function Hero({ message, onMessage }: Props) {
           <path d="M88 26c4 0 8 2 12 6l92 100h-26c-6 0-10-2-14-7L82 34c-4-5-1-8 6-8Z" fill="#2c4a63" />
           <path d="M112 45l64 77h-14L98 40Z" fill="#4d7596" />
         </svg>
-        <div className="van-side">
-          <h1>O seu anúncio anda por Luanda.</h1>
+        <div className="van-side" />
+        <h1>O seu anúncio anda por Luanda.</h1>
+        <div className="van-copy">
           <p>
             Os candongueiros sempre levaram dicas nas traseiras. Agora levam a sua marca num painel LED no tejadilho, nas
             zonas e às horas que escolher.
           </p>
           <div className="actions">
-            <Button asChild>
+            <Button asChild className="max-[540px]:flex-1 max-[540px]:px-[0.6em] max-[540px]:py-[0.8em] max-[540px]:text-[15px]">
               <a href="#contacto">Quero anunciar</a>
             </Button>
-            <Button asChild variant="outline">
+            <Button asChild variant="outline" className="max-[540px]:flex-1 max-[540px]:px-[0.6em] max-[540px]:py-[0.8em] max-[540px]:text-[15px]">
               <a href="#frotas">Tenho uma frota</a>
             </Button>
           </div>
